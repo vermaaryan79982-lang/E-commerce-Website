@@ -1,0 +1,44 @@
+.icon-circle {
+  width: 80px;
+  height: 80px;
+}
+
+@media (max-width: 767.98px) {
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.footer input::placeholder {
+  color: #9a9a9a;
+}
+
+.footer input:focus {
+  background: transparent;
+  color: #fff;
+  border-color: #fff;
+  box-shadow: none;
+}
+
+.footer a {
+  transition: 0.3s;
+}
+
+.footer h6 {
+      color:#fff;
+}
+
+.footer h2 {
+      color:#fff;
+}
+
+.footer a:hover {
+  color: #fff !important;
+}
+
+@media (max-width: 576px) {
+  .footer .btn {
+    width: 110px;
+  }
+}

@@ -1,0 +1,1834 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce Website</title>
+
+    <meta
+      name="description"
+      content="Ecommerce is a free UI Kit from Paperpillar that you can use for your personal or commercial project."
+    />
+    <meta
+      name="keywords"
+      content="ecommerce, online shopping, fashion, clothing, shoes, accessories, bags, electronics, gift cards, sale, shopping website, bootstrap, html, scss"
+    />
+
+    <link
+      rel="shortcut icon"
+      href="/src/assets/icons/favicon.jpg"
+      type="image/x-icon"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="module" src="/src/js/main.js"></script>
+  </head>
+
+  <body>
+    <!--=========================
+    Top Header
+    ==========================-->
+
+    <header class="border-bottom py-2 d-none d-lg-block">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          <!-- Left -->
+
+          <div class="d-flex gap-4">
+            <a href="#" class="text-decoration-none text-secondary small">
+              English
+            </a>
+
+            <a href="#" class="text-decoration-none text-secondary small">
+              Dollar
+            </a>
+          </div>
+
+          <!-- Right -->
+
+          <div class="d-flex gap-4">
+            <a href="#" class="text-decoration-none text-secondary small">
+              Tracking Package
+            </a>
+
+            <a href="#" class="text-decoration-none text-secondary small">
+              FAQ
+            </a>
+
+            <a href="#" class="text-decoration-none text-secondary small">
+              About Us
+            </a>
+
+            <a href="#" class="text-decoration-none text-secondary small">
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!--=========================
+    Navbar
+    ==========================-->
+
+    <nav class="navbar navbar-expand-lg bg-white border-top py-3">
+      <div class="container">
+        <!-- Logo -->
+
+        <a class="navbar-brand fw-bold fs-2" href="#"> ECOMMERCE </a>
+
+        <!-- Toggle -->
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapse -->
+
+        <div class="collapse navbar-collapse mt-3 mt-lg-0" id="navbarMenu">
+          <!-- Search -->
+
+          <form
+            class="search-box position-relative d-flex mx-lg-4 my-3 my-lg-0 flex-grow-1"
+            style="max-width: 340px"
+          >
+            <input
+              class="form-control rounded-pill border-0 bg-light pe-5"
+              type="search"
+              placeholder="Search here"
+            />
+
+            <button
+              type="submit"
+              class="btn border-0 bg-transparent position-absolute top-50 end-0 translate-middle-y me-2"
+            >
+              <img src="/src/assets/icons/search.png" alt="Search" />
+            </button>
+          </form>
+
+          <!-- Menu -->
+
+          <ul class="navbar-nav ms-3 me-auto">
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                All Category
+              </a>
+
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#">Men</a></li>
+                <li><a class="dropdown-item" href="#">Women</a></li>
+                <li><a class="dropdown-item" href="#">Kids</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"> Gift Cards </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#"> Special Event </a>
+            </li>
+          </ul>
+
+          <!-- Icons -->
+
+          <div
+            class="d-flex justify-content-center align-items-center gap-4 mt-3 mt-lg-0"
+          >
+            <a href="#">
+              <img src="/src/assets/icons/black heart.png" alt="Heart" />
+            </a>
+
+            <a href="#">
+              <img src="/src/assets/icons/user.png" alt="User" />
+            </a>
+
+            <a href="#">
+              <img src="/src/assets/icons/shop.png" alt="Cart" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!--=========================
+Hero Section
+==========================-->
+
+    <section class="hero py-3">
+      <div class="container">
+        <div class="row g-3">
+          <!--=====================
+            Left Hero Image
+            ======================-->
+
+          <div class="col-12 col-lg-8">
+            <div class="hero-left position-relative rounded-5 overflow-hidden">
+              <img
+                src="/src/assets/images/hero image.jpeg"
+                class="img-fluid w-100 h-100 object-fit-cover"
+                alt="Hero"
+              />
+
+              <div
+                class="hero-content position-absolute top-0 start-0 text-white p-4 p-lg-5"
+              >
+                <h1 class="hero-title fw-light mb-4">Color of Summer Outfit</h1>
+
+                <p class="hero-desc mb-4">
+                  100+ Collections for your outfit inspirations in this summer.
+                </p>
+
+                <a href="#" class="btn btn-dark rounded-pill px-4 py-3">
+                  VIEW COLLECTIONS
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--=====================
+            Desktop Right Cards
+            ======================-->
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <div class="row g-3">
+              <!-- Outdoor -->
+
+              <div class="col-12">
+                <div
+                  class="side-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/outdoor.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Outdoor"
+                  />
+
+                  <div class="position-absolute top-0 start-0 p-4">
+                    <h2 class="side-title">Outdoor Active</h2>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Casual -->
+
+              <div class="col-12">
+                <div
+                  class="side-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/casual.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Casual"
+                  />
+
+                  <div class="position-absolute top-0 start-0 p-4">
+                    <h2 class="side-title">Casual Comfort</h2>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--=====================
+        Mobile Slider Starts
+        ======================-->
+
+        <div class="d-lg-none mt-3">
+          <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+              <!-- Outdoor -->
+
+              <div class="swiper-slide">
+                <div
+                  class="side-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/outdoor.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Outdoor"
+                  />
+
+                  <div class="position-absolute top-0 start-0 p-4">
+                    <h2 class="side-title">Outdoor Active</h2>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Casual -->
+
+              <div class="swiper-slide">
+                <div
+                  class="side-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/casual.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Casual"
+                  />
+
+                  <div class="position-absolute top-0 start-0 p-4">
+                    <h2 class="side-title">Casual Comfort</h2>
+                  </div>
+                </div>
+              </div>
+
+              <!--=====================
+                    Shirt
+                    ======================-->
+
+              <div class="swiper-slide">
+                <div
+                  class="bottom-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/shirt.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Shirt"
+                  />
+
+                  <div class="bottom-content position-absolute">
+                    <h2>Say it with Shirt</h2>
+
+                    <img
+                      src="/src/assets/icons/arrow.png"
+                      class="arrow"
+                      alt="Arrow"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!--=====================
+                    Funky
+                    ======================-->
+
+              <div class="swiper-slide">
+                <div
+                  class="bottom-card position-relative rounded-5 overflow-hidden"
+                >
+                  <img
+                    src="/src/assets/images/funky.jpeg"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt="Funky"
+                  />
+
+                  <div class="bottom-content position-absolute">
+                    <h2>Funky Never Get Old</h2>
+
+                    <img
+                      src="/src/assets/icons/arrow.png"
+                      class="arrow"
+                      alt="Arrow"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--=====================
+Mobile Casual Inspirations
+=====================-->
+
+        <div class="d-lg-none mt-4">
+          <div class="text-left">
+            <h2 class="bottom-heading mb-3">Casual Inspirations</h2>
+
+            <p class="text-secondary mb-4">
+              Our favorite combinations for casual outfit that can inspire you
+              to apply on your daily activity.
+            </p>
+
+            <a href="#" class="btn btn-outline-dark rounded-pill px-4 py-3">
+              BROWSE INSPIRATIONS
+            </a>
+          </div>
+        </div>
+
+        <!--=====================
+        Desktop Bottom Section
+        ======================-->
+
+        <div class="row g-3 mt-3 d-none d-lg-flex">
+          <!-- Inspiration -->
+
+          <div class="col-lg-3">
+            <div class="h-100 d-flex flex-column justify-content-center">
+              <h2 class="bottom-heading mb-4">Casual Inspirations</h2>
+
+              <p class="text-secondary mb-4">
+                Our favorite combinations for casual outfit that can inspire you
+                to apply on your daily activity.
+              </p>
+
+              <a
+                href="#"
+                class="btn btn-outline-dark rounded-pill px-4 py-3 align-self-start"
+              >
+                BROWSE INSPIRATIONS
+              </a>
+            </div>
+          </div>
+
+          <!-- Shirt -->
+
+          <div class="col-lg-5">
+            <div
+              class="bottom-card position-relative rounded-5 overflow-hidden"
+            >
+              <img
+                src="/src/assets/images/shirt.jpeg"
+                class="img-fluid w-100 h-100 object-fit-cover"
+                alt="Shirt"
+              />
+
+              <div class="bottom-content position-absolute">
+                <h2>Say it with Shirt</h2>
+
+                <img
+                  src="/src/assets/icons/arrow.png"
+                  class="arrow"
+                  alt="Arrow"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Funky -->
+
+          <div class="col-lg-4">
+            <div
+              class="bottom-card position-relative rounded-5 overflow-hidden"
+            >
+              <img
+                src="/src/assets/images/funky.jpeg"
+                class="img-fluid w-100 h-100 object-fit-cover"
+                alt="Funky"
+              />
+
+              <div class="bottom-content position-absolute">
+                <h2>Funky Never Get Old</h2>
+
+                <img
+                  src="/src/assets/icons/arrow.png"
+                  class="arrow"
+                  alt="Arrow"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--=========================
+Trending Section
+==========================-->
+
+    <section class="trending py-4">
+      <div class="container">
+        <!-- Heading -->
+
+        <div class="row align-items-center mb-5">
+          <div class="col-lg-4">
+            <h2 class="display-5 fw-light mb-4 mb-lg-0">Trending</h2>
+          </div>
+
+          <div class="col-lg-8">
+            <ul
+              class="nav nav-pills justify-content-lg-end justify-content-center flex-wrap gap-2"
+              id="productTab"
+              role="tablist"
+            >
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active rounded-pill px-4 py-2"
+                  id="shoes-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#shoes"
+                  type="button"
+                >
+                  Shoes
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link rounded-pill px-4 py-2"
+                  id="hat-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#hat"
+                  type="button"
+                >
+                  Hat
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link rounded-pill px-4 py-2"
+                  id="jacket-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#jacket"
+                  type="button"
+                >
+                  Jackets
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link rounded-pill px-4 py-2"
+                  id="tshirt-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#tshirt"
+                  type="button"
+                >
+                  T-Shirt
+                </button>
+              </li>
+
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link rounded-pill px-4 py-2"
+                  id="shorts-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#shorts"
+                  type="button"
+                >
+                  Shorts
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tab Content -->
+
+        <div class="tab-content">
+          <!--=========================
+            Shoes
+            ==========================-->
+
+          <div class="tab-pane fade show active" id="shoes" role="tabpanel">
+            <div class="row g-4">
+              <!-- Product 1 -->
+
+              <div class="col-6 col-lg-3 order-1">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/black Shoes.png"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt=""
+                    />
+
+                    <button
+                      class="btn heart-btn red rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Casual Shoe</h5>
+
+                    <p class="text-secondary mb-0">$225</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+
+              <div class="col-6 col-lg-3 order-2">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/white shoes.png"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt=""
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Skateboard Shoe</h5>
+
+                    <p class="text-secondary mb-0">$125</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+
+              <div class="col-12 col-lg-6 order-3">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/red shoes.png"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt=""
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Skateboard Shoe</h5>
+
+                    <p class="text-secondary mb-0">$125</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4 -->
+
+              <div class="col-12 col-lg-6 order-6 order-lg-4">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/white green shoes.png"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Basket Shoe"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Skateboard Shoe</h5>
+
+                    <p class="text-secondary mb-0">$125</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+
+              <div class="col-6 col-lg-3 order-4 order-lg-5">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/white black.png"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Canvas Shoe"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Basket Shoe</h5>
+
+                    <p class="text-secondary mb-0">$125</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+
+              <div class="col-6 col-lg-3 order-5 order-lg-6">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/orange shoes.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Classic Shoe"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Sportwear Shoe</h5>
+
+                    <p class="text-secondary mb-0">$159</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--=========================
+Hat Products
+==========================-->
+
+          <div
+            class="tab-pane fade"
+            id="hat"
+            role="tabpanel"
+            aria-labelledby="hat-tab"
+          >
+            <div class="row g-4">
+              <!-- Product 1 -->
+
+              <div class="col-6 col-lg-3 order-1">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat1.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn red rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Summer Hat</h5>
+
+                    <p class="text-secondary mb-0">$65</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+
+              <div class="col-6 col-lg-3 order-2">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Casual Hat</h5>
+
+                    <p class="text-secondary mb-0">$72</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+
+              <div class="col-12 col-lg-6 order-3">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Fashion Hat</h5>
+
+                    <p class="text-secondary mb-0">$95</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4 -->
+
+              <div class="col-12 col-lg-6 order-6 order-lg-4">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat4.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Classic Hat</h5>
+
+                    <p class="text-secondary mb-0">$88</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+
+              <div class="col-6 col-lg-3 order-4 order-lg-5">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat5.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Beach Hat</h5>
+
+                    <p class="text-secondary mb-0">$59</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+
+              <div class="col-6 col-lg-3 order-5 order-lg-6">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/hat2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Hat"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Premium Hat</h5>
+
+                    <p class="text-secondary mb-0">$80</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--=========================
+Jackets Products
+==========================-->
+
+          <div
+            class="tab-pane fade"
+            id="jacket"
+            role="tabpanel"
+            aria-labelledby="jacket-tab"
+          >
+            <div class="row g-4">
+              <!-- Product 1 -->
+
+              <div class="col-6 col-lg-3 order-1">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket6.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Leather Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn red rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Leather Jacket</h5>
+
+                    <p class="text-secondary mb-0">$180</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+
+              <div class="col-6 col-lg-3 order-2">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Denim Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Denim Jacket</h5>
+
+                    <p class="text-secondary mb-0">$155</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+
+              <div class="col-12 col-lg-6 order-3">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket6.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Winter Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Winter Jacket</h5>
+
+                    <p class="text-secondary mb-0">$225</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4 -->
+
+              <div class="col-12 col-lg-6 order-6 order-lg-4">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Bomber Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Bomber Jacket</h5>
+
+                    <p class="text-secondary mb-0">$195</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+
+              <div class="col-6 col-lg-3 order-4 order-lg-5">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Casual Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Casual Jacket</h5>
+
+                    <p class="text-secondary mb-0">$145</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+
+              <div class="col-6 col-lg-3 order-5 order-lg-6">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/jacket6.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Hoodie Jacket"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Hoodie Jacket</h5>
+
+                    <p class="text-secondary mb-0">$170</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--=========================
+T-Shirt Products
+==========================-->
+
+          <div
+            class="tab-pane fade"
+            id="tshirt"
+            role="tabpanel"
+            aria-labelledby="tshirt-tab"
+          >
+            <div class="row g-4">
+              <!-- Product 1 -->
+
+              <div class="col-6 col-lg-3 order-1">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt1.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Basic T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn red rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Basic T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$45</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+
+              <div class="col-6 col-lg-3 order-2">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Printed T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Printed T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$55</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+
+              <div class="col-12 col-lg-6 order-3">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Oversized T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Oversized T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$69</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4 -->
+
+              <div class="col-12 col-lg-6 order-6 order-lg-4">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt4.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Polo T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Polo T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$75</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+
+              <div class="col-6 col-lg-3 order-4 order-lg-5">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt1.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Cotton T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Cotton T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$49</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+
+              <div class="col-6 col-lg-3 order-5 order-lg-6">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/T-shirt2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Graphic T-Shirt"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Graphic T-Shirt</h5>
+
+                    <p class="text-secondary mb-0">$62</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--=========================
+Shorts Products
+==========================-->
+
+          <div
+            class="tab-pane fade"
+            id="shorts"
+            role="tabpanel"
+            aria-labelledby="shorts-tab"
+          >
+            <div class="row g-4">
+              <!-- Product 1 -->
+
+              <div class="col-6 col-lg-3 order-1">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short1.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Casual Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Casual Shorts</h5>
+
+                    <p class="text-secondary mb-0">$45</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 2 -->
+
+              <div class="col-6 col-lg-3 order-2">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Denim Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Denim Shorts</h5>
+
+                    <p class="text-secondary mb-0">$58</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 3 -->
+
+              <div class="col-12 col-lg-6 order-3">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Sport Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Sport Shorts</h5>
+
+                    <p class="text-secondary mb-0">$75</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4 -->
+
+              <div class="col-12 col-lg-6 order-6 order-lg-4">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short2.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-lg"
+                      alt="Cotton Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Cotton Shorts</h5>
+
+                    <p class="text-secondary mb-0">$68</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 5 -->
+
+              <div class="col-6 col-lg-3 order-4 order-lg-5">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short1.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Beach Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Beach Shorts</h5>
+
+                    <p class="text-secondary mb-0">$49</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Product 6 -->
+
+              <div class="col-6 col-lg-3 order-5 order-lg-6">
+                <div class="card border-0 bg-transparent h-100">
+                  <div class="position-relative">
+                    <img
+                      src="/src/assets/images/short3.jpeg"
+                      class="card-img-top rounded-5 object-fit-cover product-sm"
+                      alt="Premium Shorts"
+                    />
+
+                    <button
+                      class="btn heart-btn rounded-circle shadow-sm position-absolute top-0 end-0 m-3 p-2"
+                    >
+                      <img src="/src/assets/icons/heart.png" alt="heart" />
+                    </button>
+                  </div>
+
+                  <div class="card-body px-0">
+                    <h5 class="fw-medium mb-1">Premium Shorts</h5>
+
+                    <p class="text-secondary mb-0">$62</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- End Tab Content -->
+        </div>
+      </div>
+    </section>
+
+    <!-- colors -->
+
+    <section class="container py-5">
+      <div class="row align-items-center g-4">
+        <!-- Left -->
+        <div class="col-12 col-lg-3">
+          <h2 class="display-5 fw-light lh-1 mb-0" style="max-width: 220px">
+            <span class="d-block d-lg-inline">Explore</span>
+            <span class="fw-light">by Colors</span>
+          </h2>
+        </div>
+
+        <!-- Right -->
+        <div class="col-12 col-lg-9">
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color red"></span>
+              RED PASTEL
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color lime"></span>
+              LIME GREEN
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color navy"></span>
+              NAVY BLUE
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color white border"></span>
+              CLEAN WHITE
+            </a>
+
+            <div class="w-100"></div>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color sky"></span>
+              BLUE SKY
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color purple"></span>
+              PURPLE
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color pink"></span>
+              PINK
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color yellow"></span>
+              YELLOW
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-light border rounded-pill px-4 py-3 d-flex align-items-center gap-2"
+            >
+              <span class="color green"></span>
+              DARK GREEN
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--=========================
+Review Slider
+==========================-->
+
+    <section class="container my-5">
+      <div class="swiper reviewSwiper rounded-5">
+        <div class="swiper-wrapper">
+          <!--=========================
+            Slide 1
+            ==========================-->
+
+          <div class="swiper-slide">
+            <div class="review-banner">
+              <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                  <div class="col-12 col-lg-5">
+                    <div class="review-content text-white">
+                      <small class="d-block mb-3"> What people said </small>
+
+                      <h2>Love the way they handle the order.</h2>
+
+                      <p>
+                        Very professional and friendly at the same time. They
+                        packed the order on schedule and the detail of their
+                        wrapping is top notch. One of my best experiences buying
+                        online items.
+                      </p>
+
+                      <div class="d-flex align-items-center gap-3">
+                        <!-- Mobile Only -->
+                        <img
+                          src="/src/assets/icons/profile.png"
+                          class="profile-img d-block d-md-none"
+                          alt="Profile"
+                        />
+
+                        <div>
+                          <h5 class="mb-1">Samantha William</h5>
+
+                          <small> Fashion Enthusiast </small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-7"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--=========================
+            Slide 2
+            ==========================-->
+
+          <div class="swiper-slide">
+            <div class="review-banner">
+              <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                  <div class="col-12 col-lg-5">
+                    <div class="review-content text-white">
+                      <small class="d-block mb-3"> What people said </small>
+
+                      <h2>Love the way they handle the order.</h2>
+
+                      <p>
+                        Very professional and friendly at the same time. They
+                        packed the order on schedule and the detail of their
+                        wrapping is top notch. One of my best experience for
+                        buying online items. Surely will come back for another
+                        purchase.
+                      </p>
+
+                      <div class="d-flex align-items-center gap-3">
+                        <!-- Mobile Only -->
+                        <img
+                          src="/src/assets/icons/profile.png"
+                          class="profile-img d-block d-md-none"
+                          alt="Profile"
+                        />
+
+                        <div>
+                          <h5 class="mb-1">Samantha William</h5>
+
+                          <small> Fashion Enthusiast </small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-7"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <!-- Heading -->
+
+        <div class="row mb-5">
+          <div class="col-lg-5">
+            <h2 class="display-4 fw-light lh-1">
+              Why you'll love to shop on our website
+            </h2>
+          </div>
+        </div>
+
+        <!-- Features -->
+
+        <div class="row g-5">
+          <!-- Card 1 -->
+
+          <div class="col-12 col-md-4">
+            <div class="h-100">
+              <div
+                class="rounded-circle bg-dark text-white d-flex justify-content-center align-items-center mb-4 icon-circle"
+              >
+                <i class="bi bi-heart-fill">
+                  <img src="/src/assets/icons/heart.png" alt="heart" />
+                </i>
+              </div>
+
+              <h3 class="fs-3 fw-normal mb-3">Take care with love</h3>
+
+              <p class="text-secondary mb-0">
+                We take care your package with full of attention and of course
+                full of love. We want to make sure you'll receive your package
+                like your receive your birthday gift.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+
+          <div class="col-12 col-md-4">
+            <div class="h-100">
+              <div
+                class="rounded-circle bg-dark text-white d-flex justify-content-center align-items-center mb-4 icon-circle"
+              >
+                <i class="bi bi-telephone-fill">
+                  <img src="/src/assets/icons/phone.png" alt="phone" />
+                </i>
+              </div>
+
+              <h3 class="fs-3 fw-normal mb-3">Friendly Customer Service</h3>
+
+              <p class="text-secondary mb-0">
+                You do not need to worry when you want to check your package. We
+                will always answer whatever your questions. Just click on the
+                chat icon and we will talk.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+
+          <div class="col-12 col-md-4">
+            <div class="h-100">
+              <div
+                class="rounded-circle bg-dark text-white d-flex justify-content-center align-items-center mb-4 icon-circle"
+              >
+                <i class="bi bi-arrow-repeat">
+                  <img src="/src/assets/icons/scroll.png" alt="scroll" />
+                </i>
+              </div>
+
+              <h3 class="fs-3 fw-normal mb-3">Refund Process</h3>
+
+              <p class="text-secondary mb-0">
+                Refund is a such bad experience and we don't want that thing
+                happen to you. But when it's happen we will make sure you will
+                through smooth and friendly process.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+From The Blog
+========================= -->
+
+    <section class="container py-5">
+      <h2 class="fw-light display-4 mb-5">From The Blog</h2>
+
+      <div class="row align-items-stretch g-5">
+        <!-- Blog Image -->
+        <div class="col-lg-6">
+          <img
+            src="/src/assets/images/blog image.png"
+            class="img-fluid w-100 h-100 object-fit-cover rounded-5 blog-img"
+            alt="Blog"
+          />
+        </div>
+
+        <!-- Blog Content -->
+        <div class="col-lg-6 d-flex">
+          <div
+            class="d-flex flex-column justify-content-center h-100 ps-lg-4 blog-content"
+          >
+            <h2 class="display-4 fw-light lh-sm mb-4">
+              How to combine your daily outfit to look fresh and cool.
+            </h2>
+
+            <p class="text-secondary fs-5 lh-lg mb-5">
+              Maybe you don’t need to buy new clothes to have a nice, cool and
+              fresh-looking outfit every day. Sometimes all you need is to mix
+              and match the clothes already in your wardrobe. The right
+              combination can completely transform your style while keeping your
+              look simple, elegant and comfortable.
+            </p>
+
+            <div>
+              <button class="btn btn-outline-dark rounded-pill px-5 py-3">
+                READ MORE
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer bg-dark text-white py-5">
+      <div class="container">
+        <div class="row gy-5">
+          <!-- Left -->
+          <div class="col-12 col-lg-4">
+            <h2 class="fw-bold display-6 mb-3">ECOMMERCE</h2>
+
+            <p class="text-secondary mb-4 col-lg-10">
+              Ecommerce is a free UI Kit from Paperpillar that you can use for
+              your personal or commercial project.
+            </p>
+
+            <form class="d-flex flex-column flex-sm-row gap-3">
+              <input
+                type="email"
+                class="form-control rounded-pill bg-transparent border-secondary text-white px-4 py-3"
+                placeholder="Type your email address"
+              />
+
+              <button class="btn btn-light rounded-pill px-4 flex-shrink-0">
+                Submit
+              </button>
+            </form>
+          </div>
+
+          <!-- Right -->
+
+          <div class="col-12 col-lg-8">
+            <div class="row justify-content-lg-end g-5">
+              <!-- Popular -->
+              <div class="col-6 col-md-4 col-lg-3">
+                <h6 class="text-uppercase fw-bold small mb-4">Popular</h6>
+
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Shoes</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >T-Shirt</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Jackets</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Hat</a
+                    >
+                  </li>
+
+                  <li>
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Accessories</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Menu -->
+              <div class="col-6 col-md-4 col-lg-3">
+                <h6 class="text-uppercase fw-bold small mb-4">Menu</h6>
+
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >All Category</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Gift Cards</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Special Events</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Testimonial</a
+                    >
+                  </li>
+
+                  <li>
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Blog</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Other -->
+              <div class="col-6 col-md-4 col-lg-3">
+                <h6 class="text-uppercase fw-bold small mb-4">Other</h6>
+
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Tracking Package</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >FAQ</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >About Us</a
+                    >
+                  </li>
+
+                  <li class="mb-3">
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Contact Us</a
+                    >
+                  </li>
+
+                  <li>
+                    <a href="#" class="text-secondary text-decoration-none"
+                      >Terms & Conditions</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
